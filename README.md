@@ -11,4 +11,5 @@ Saved in DB
 Installation:
 - Run the sql on your characters db
 - Toss the lua script in /bin/lua_scripts
+- Create an NPC to use for your lottery. Set the ID in the top of the script.
 - .reload ale
